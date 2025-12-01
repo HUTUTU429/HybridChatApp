@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hybrid Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="loginPanel">
+            <h2>请输入你的用户ID</h2>
+            <input type="text" id="userIdInput" placeholder="例如：Alice">
+            <button onclick="login()">进入聊天</button>
+        </div>
+
+        <div id="chatPanel" style="display: none;">
+            <div id="messageContainer"></div>
+            <div class="input-area">
+                <input type="text" id="messageInput" placeholder="输入消息...">
+                <button onclick="sendMessage()">发送</button>
+                <!-- 进阶功能：添加文件选择按钮 -->
+                <!-- <input type="file" id="fileInput" accept="image/*,video/*,audio/*"> -->
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
